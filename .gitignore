@@ -1,0 +1,16 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserdatad
+*.xcscmblueprint
+*.xccheckout
+*.xcworkspace/xcuserdata/
+
+# SwiftPM
+.build/
+
+# CocoaPods (на будущее)
+Pods/
+
+# macOS
+.DS_Store
